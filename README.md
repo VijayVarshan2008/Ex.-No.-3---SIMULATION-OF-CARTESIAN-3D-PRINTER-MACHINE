@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
-### DATE: 
+### DATE: 20/12/2026
 
 ## AIM:
 ### To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
@@ -59,9 +59,22 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
+<img width="1810" height="877" alt="image" src="https://github.com/user-attachments/assets/df8d389c-3807-4ff1-94ed-d19a94367bfb" />
 
-### Name: 
-### Register Number:
+
+<img width="1481" height="821" alt="image" src="https://github.com/user-attachments/assets/da690fd9-e531-478a-a7be-5f86c09d0b4b" />
+
+
+<img width="1030" height="717" alt="image" src="https://github.com/user-attachments/assets/d4fc7740-585c-4f6f-81e4-c995413d5b38" />
+
+
+
+<img width="1203" height="822" alt="image" src="https://github.com/user-attachments/assets/2b52a7ec-94e9-4ebe-8fed-7bda8185aeb5" />
+
+<img width="1475" height="826" alt="image" src="https://github.com/user-attachments/assets/0a9814b8-a888-4596-b41f-7cfe6bceff87" />
+
+### Name: M VIJAY VARSHAN
+### Register Number: 26010204
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
